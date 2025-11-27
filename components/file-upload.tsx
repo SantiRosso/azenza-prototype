@@ -3,7 +3,6 @@
 import type React from "react"
 
 import { useRef, useState } from "react"
-import Image from "next/image"
 
 interface FileUploadProps {
   onFileSelect: (base64: string, preview: string) => void
