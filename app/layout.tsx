@@ -8,7 +8,7 @@ const geist = Geist({ subsets: ["latin"] })
 const geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Perfilecto AI - Analiza tu Perfil de Redes Sociales",
+  title: "Azenza AI - Analiza tu Perfil de Redes Sociales",
   description: "Obtén un análisis profesional de tu perfil en redes sociales con inteligencia artificial",
   viewport: {
     width: "device-width",

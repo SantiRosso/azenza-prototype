@@ -51,7 +51,7 @@ export default function Home() {
       <div className="container mx-auto px-4 py-8 md:py-16 max-w-4xl">
         {/* Header */}
         <header className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-3">Perfilecto AI</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-3">Azenza AI</h1>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto">
             Analiza tu perfil de redes sociales con IA y descubre cómo mejorar tu presencia digital
           </p>
