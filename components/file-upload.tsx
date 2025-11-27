@@ -69,6 +69,13 @@ export default function FileUpload({ onFileSelect, selectedImage, onAnalyze, loa
 
   return (
     <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8 md:p-12">
+      <input
+        ref={fileInputRef}
+        type="file"
+        accept="image/png,image/jpeg,image/webp"
+        onChange={(e) => e.target.files?.[0] && handleFile(e.target.files[0])}
+        className="hidden"
+      />
       {!selectedImage ? (
         <div
           onDragEnter={handleDrag}
@@ -80,13 +87,6 @@ export default function FileUpload({ onFileSelect, selectedImage, onAnalyze, loa
             dragActive ? "border-blue-500 bg-blue-50" : "border-slate-300 hover:border-slate-400 hover:bg-slate-50"
           }`}
         >
-          <input
-            ref={fileInputRef}
-            type="file"
-            accept="image/png,image/jpeg,image/webp"
-            onChange={(e) => e.target.files?.[0] && handleFile(e.target.files[0])}
-            className="hidden"
-          />
           <svg className="w-16 h-16 mx-auto mb-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path
               strokeLinecap="round"
